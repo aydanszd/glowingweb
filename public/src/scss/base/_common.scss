@@ -1,0 +1,6 @@
+@use "../vendors/variables" as v;
+
+body,
+html {
+    font-family: v.$base_font;
+}

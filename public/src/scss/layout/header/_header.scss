@@ -1,0 +1,126 @@
+@use "../../vendors/variables" as *;
+@use "../../vendors/mixin" as *;
+@use "../../vendors/extend" as*;
+
+
+.glow-header {
+    background: $header-bg;
+    border-bottom: 1px solid rgba(0, 0, 0, .06);
+    height: 100px;
+
+    .container {
+        padding-top: .6rem;
+        padding-bottom: .6rem;
+        transform: translateX(-8px);
+    }
+}
+
+.nav-left {
+    .menu {
+        li {
+            a {
+                @include li-link;
+            }
+        }
+    }
+}
+
+.brand {
+    margin-top: -40px;
+    margin-left: 312px;
+
+    img {
+        height: auto;
+        width: 180px;
+        margin-left: 94px;
+    }
+}
+
+.nav-right {
+    a {
+        display: inline-flex;
+        transform: translateX(1230px);
+        margin-top: -40px;
+        color: $text;
+        text-decoration: none;
+        display: inline-block;
+        padding: 2px;
+
+        i {
+            font-size: 28px;
+            vertical-align: middle;
+            font-weight: lighter;
+
+        }
+
+        &:hover {
+            opacity: .8;
+        }
+
+        &.cart {
+            .badge {
+                position: absolute;
+                top: -6px;
+                right: -8px;
+                background: $text;
+                color: $header-bg;
+                font-size: .65rem;
+                padding: .15rem .35rem;
+            }
+        }
+    }
+}
+
+.burger {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: .35rem .6rem;
+    border: 1px solid $text;
+    border-radius: 6px;
+    background: $header-bg;
+    color: $text;
+}
+
+.mobile-menu {
+    position: sticky;
+    inset: 0;
+    background: rgba(0, 0, 0, .35);
+    display: none;
+    z-index: 1050;
+
+    &.show {
+        display: block;
+    }
+
+    .mobile-menu-inner {
+        background: $header-bg;
+        width: 88%;
+        max-width: 360px;
+        height: 100%;
+        padding: 1.25rem;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, .18);
+
+        .close {
+            position: absolute;
+            top: .75rem;
+            right: .75rem;
+        }
+
+        ul {
+            margin-top: 2.5rem;
+
+            li a {
+                display: block;
+                padding: .75rem 0;
+                color: $text;
+                text-decoration: none;
+                border-bottom: 1px solid rgba(0, 0, 0, .06);
+
+                &:hover {
+                    color: $muted;
+                }
+            }
+        }
+    }
+}

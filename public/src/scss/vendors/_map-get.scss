@@ -1,0 +1,11 @@
+@use "../vendors/variables"as *;
+$colors: (
+    old: $oldprice,
+    new: $text,
+    text: #333
+);
+
+$fonts: (
+    price: 600,
+    title: 600
+);

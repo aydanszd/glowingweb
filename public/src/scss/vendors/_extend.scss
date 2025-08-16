@@ -1,0 +1,49 @@
+@use "../vendors/variables" as *;
+@use "../vendors/mixin" as *;
+
+%heading-style {
+    font-weight: 600;
+    margin-top: 20px;
+    font-size: 40px;
+    line-height: 2.2;
+}
+
+
+.icon-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: $header-bg;
+    border: 1px solid #eaeaea;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, .08);
+    cursor: pointer;
+
+    i {
+        font-size: 20px;
+        line-height: 1;
+        vertical-align: middle;
+        color: $text;
+    }
+}
+
+%button-base {
+    margin: 0 auto;
+    display: inline-block;
+    padding: 16px 34px;
+    border-radius: 3px;
+    font-weight: 500;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: $header-bg;
+    color: $text;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+%button-hover {
+    background-color: #4e7661;
+    color: $header-bg;
+}
+

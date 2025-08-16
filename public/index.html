@@ -1,0 +1,505 @@
+<!doctype html>
+<html lang="az">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="stylesheet" href="./src/scss/style.css">
+    <title>Glowing web</title>
+</head>
+
+<body>
+
+    <header class="glow-header sticky-top">
+        <div class="container">
+            <div class="row align-items-center g-0">
+                <div class="col-6 col-lg-5 col-xl-4">
+                    <nav class="nav-left d-none d-lg-block">
+                        <ul class="menu list-unstyled d-flex align-items-center gap-3 mb-0">
+                            <li><a href="#">Home <i class="ri-arrow-down-s-line"></i></a></li>
+                            <li><a href="#">Shop <i class="ri-arrow-down-s-line"></i></a></li>
+                            <li><a href="#">Product <i class="ri-arrow-down-s-line"></i></a></li>
+                            <li><a href="#">Pages <i class="ri-arrow-down-s-line"></i></a></li>
+                            <li><a href="#">Blog <i class="ri-arrow-down-s-line"></i></a></li>
+                        </ul>
+                    </nav>
+                    <button class="btn burger d-lg-none" id="openMobileMenu" aria-label="Menu">
+                        <i class="ri-menu-line"></i>
+                    </button>
+                </div>
+
+                <!-- Logo -->
+                <div class="brand">
+                    <div class="col-6 col-lg-2 col-xl-5 text-center">
+                        <img src="https://glowing-theme.myshopify.com/cdn/shop/files/logo-dark.png?v=1736504155" alt="">
+                    </div>
+                </div>
+
+                <div class="nav-right">
+                    <div class="col-12 col-lg-5 col-xl-3">
+                        <div class="nav-right d-flex justify-content-end align-items-center gap-3">
+                            <a href="#" aria-label="Search"><i class="ri-search-line"></i></a>
+                            <a href="#" aria-label="Account"><i class="ri-user-line"></i></a>
+                            <a href="#" aria-label="Wishlist"><i class="ri-star-line"></i></a>
+                            <a href="#" class="cart" aria-label="Cart">
+                                <i class="ri-shopping-bag-line"></i>
+                                <span class="badge rounded-pill">2</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="mobile-menu" id="mobileMenu">
+            <div class="mobile-menu-inner">
+                <button class="btn close" id="closeMobileMenu" aria-label="Close"><i class="ri-close-line"></i></button>
+                <ul class="list-unstyled">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Shop</a></li>
+                    <li><a href="#">Product</a></li>
+                    <li><a href="#">Pages</a></li>
+                    <li><a href="#">Blog</a></li>
+                </ul>
+            </div>
+        </div>
+    </header>
+    <main>
+        <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="http://www.byernai.com/uploads/allimg/20230705/1-230F5114413T8.jpg" class="d-block w-100"
+                        alt="...">
+                </div>
+                <div class="carousel-item">
+                    <img src="http://www.byernai.com/uploads/allimg/20230705/1-230F5114413B7.jpg" class="d-block w-100"
+                        alt="...">
+                </div>
+                <div class="carousel-item">
+                    <img src="http://www.byernai.com/uploads/allimg/20230705/1-230F5114413T8.jpg" class="d-block w-100"
+                        alt="...">
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying"
+                data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying"
+                data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+        <section class="product-section py-5">
+            <div class="container cards-wrapper">
+                <div class="text-center mb-4">
+                    <h2>Our Featured Products</h2>
+                    <p>Get the skin you want to feel</p>
+                </div>
+
+                <div class="row g-4 justify-content-center">
+                    <!-- Card 1 -->
+                    <div class="col-12 col-sm-6 col-lg-3">
+                        <article class="product-card">
+                            <span class="ribbon sale">Sale</span>
+                            <a href="#" class="media" aria-label="Open product">
+                                <img src="https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT41WBd9zpNPjf_rxl4dpCXKEL7IWIKYIysLpAziNWl2lLYinWS"
+                                    alt="Scalp Moisturizing Cream">
+                            </a>
+                            <div class="action-bar">
+                                <button class="icon-btn" aria-label="Quick view"><i class="ri-eye-line"></i></button>
+                                <button class="icon-btn" aria-label="Add to wishlist"><i
+                                        class="ri-heart-line"></i></button>
+                                <button class="icon-btn" aria-label="Add to cart"><i
+                                        class="ri-shopping-bag-line"></i></button>
+                            </div>
+                            <div class="info">
+                                <div class="price">
+                                    <span class="old">$65.00</span>
+                                    <span class="new">$25.00</span>
+                                </div>
+                                <h3 class="title">Enriched Hand Wash</h3>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="col-12 col-sm-6 col-lg-3">
+                        <article class="product-card">
+                            <span class="ribbon new">New</span>
+                            <a href="#" class="media" aria-label="Open product">
+                                <img src="https://ruacosmetics.com/wp-content/uploads/2021/10/product-08-04-400x533.jpg"
+                                    alt="Enriched Hand & Body Wash">
+                            </a>
+                            <div class="action-bar">
+                                <button class="icon-btn" aria-label="Quick view"><i class="ri-eye-line"></i></button>
+                                <button class="icon-btn" aria-label="Add to wishlist"><i
+                                        class="ri-heart-line"></i></button>
+                                <button class="icon-btn" aria-label="Add to cart"><i
+                                        class="ri-shopping-bag-line"></i></button>
+                            </div>
+                            <div class="info">
+                                <div class="price">
+                                    <span class="new">$23.00</span>
+                                </div>
+                                <h3 class="title">Enriched Hand & Body Wash</h3>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="col-12 col-sm-6 col-lg-3">
+                        <article class="product-card">
+                            <a href="#" class="media" aria-label="Open product">
+                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGAL93-SxHR5GAHoz8Q15cQqy358AM1hDfAdYNWxw1IWgtDBr3"
+                                    alt="Enriched Duo">
+                            </a>
+                            <div class="action-bar">
+                                <button class="icon-btn" aria-label="Quick view"><i class="ri-eye-line"></i></button>
+                                <button class="icon-btn" aria-label="Add to wishlist"><i
+                                        class="ri-heart-line"></i></button>
+                                <button class="icon-btn" aria-label="Add to cart"><i
+                                        class="ri-shopping-bag-line"></i></button>
+                            </div>
+                            <div class="info">
+                                <div class="price">
+                                    <span class="new">$27.00</span>
+                                </div>
+                                <h3 class="title">Enriched Duo</h3>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- Card 4 -->
+                    <div class="col-12 col-sm-6 col-lg-3">
+                        <article class="product-card">
+                            <a href="#" class="media" aria-label="Open product">
+                                <img src="https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT41WBd9zpNPjf_rxl4dpCXKEL7IWIKYIysLpAziNWl2lLYinWS"
+                                    alt="Scalp Moisturizing Cream">
+                            </a>
+                            <div class="action-bar">
+                                <button class="icon-btn" aria-label="Quick view"><i class="ri-eye-line"></i></button>
+                                <button class="icon-btn" aria-label="Add to wishlist"><i
+                                        class="ri-heart-line"></i></button>
+                                <button class="icon-btn" aria-label="Add to cart"><i
+                                        class="ri-shopping-bag-line"></i></button>
+                            </div>
+                            <div class="info">
+                                <div class="price">
+                                    <span class="new">$29.00</span>
+                                </div>
+                                <h3 class="title">Scalp Moisturizing Cream</h3>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="glowing-hero py-5">
+            <div class="container">
+                <div class="row g-4">
+                    <!-- Left banner -->
+                    <div class="col-xl-6 col-md-12">
+                        <div class="leftbanner">
+                            <div class="banner banner--left">
+                                <img src="https://glowing-theme.myshopify.com/cdn/shop/files/banner-01.jpg?v=1736504079"
+                                    class="w-100" alt="Intensive Glow C+ Serum">
+                                <div class="banner__content">
+                                    <p class="eyebrow">NEW COLLECTION</p>
+                                    <h2>Intensive Glow C+ <br> <span>Serum </span></h2>
+                                    <a href="#" class="buttonfeatured">Explore More</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right banner -->
+                    <div class="col-xl-6 col-md-12">
+                        <div class="banner banner--right">
+                            <img src="https://glowing-theme.myshopify.com/cdn/shop/files/banner-02.jpg?v=1736504079"
+                                class="w-100" alt="Makeup Bottles">
+                            <div class="banner__content">
+                                <div class="greencard">
+                                    <h2><strong>25% off</strong> Everything</h2>
+                                </div>
+                                <p class="sub">Makeup with extended range in <br>
+                                    colors for every human.</p>
+                                <a href="#" class="buttonfeaturedr">Shop Sale</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="benefits">
+            <div class="wrap">
+                <div class="item">
+                    <div class="icon">
+                        <img src="https://cdn.shopify.com/s/files/1/0664/1188/8925/files/icon-box-01.svg?v=1728468602"
+                            alt="Free Shipping">
+                    </div>
+                    <h4>Free Shipping</h4>
+                    <p>Free Shipping for orders over $130</p>
+                </div>
+
+                <div class="item">
+                    <div class="icon">
+                        <img src="https://cdn.shopify.com/s/files/1/0664/1188/8925/files/icon-box-02.svg?v=1728963827"
+                            alt="Returns">
+                    </div>
+                    <h4>Returns</h4>
+                    <p>Within 30 days for an exchange</p>
+                </div>
+
+                <div class="item">
+                    <div class="icon">
+                        <img src="https://cdn.shopify.com/s/files/1/0664/1188/8925/files/icon-box-03.svg?v=1728963827"
+                            alt="Online Support">
+                    </div>
+                    <h4>Online Support</h4>
+                    <p>24 hours a day, 7 days a week</p>
+                </div>
+
+                <div class="item">
+                    <div class="icon">
+                        <img src="https://cdn.shopify.com/s/files/1/0664/1188/8925/files/icon-box-04.svg?v=1728963827"
+                            alt="Flexible Payment">
+                    </div>
+                    <h4>Flexible Payment</h4>
+                    <p>Pay with Multiple Credit Cards</p>
+                </div>
+            </div>
+        </section>
+        <section class="seen">
+            <h2 class="ttl">As seen in</h2>
+
+            <div class="logos">
+                <article class="item">
+                    <img class="logo"
+                        src="https://glowing-theme.myshopify.com/cdn/shop/files/featured-box-03.png?v=1736504078"
+                        alt="Parker & Co">
+                    <p class="txt">Also the customer service is phenomenal; I would purchase again.</p>
+                </article>
+
+                <article class="item">
+                    <img class="logo"
+                        src="https://glowing-theme.myshopify.com/cdn/shop/files/featured-box-02.png?v=1736504079"
+                        alt="HAYDEN">
+                    <p class="txt">Great product line. Very attentive staff to deal with.</p>
+                </article>
+
+                <article class="item">
+                    <img class="logo"
+                        src="https://glowing-theme.myshopify.com/cdn/shop/files/featured-box-01.png?v=1736504079"
+                        alt="GOOD MOOD">
+                    <p class="txt">Are you looking to upgrade your beauty at an affordable price? Look no further than
+                        e.Space.</p>
+                </article>
+            </div>
+        </section>
+        <section class="beauty">
+            <div class="hd">
+                <h2>Customer favorite beauty essentials</h2>
+                <p>Made using clean, non-toxic ingredients, our products are <br> designed for everyone.</p>
+            </div>
+
+            <div class="layout">
+                <figure class="hero">
+                    <img src="https://glowing-theme.myshopify.com/cdn/shop/files/banner-21.jpg?v=1736504096"
+                        alt="Empower Yourself">
+                    <figcaption class="figtext">
+                        <h3>Empower Yourself</h3>
+                        <span>Get the skin you want to feel</span>
+                        <a href="#" class="btn">Explore More</a>
+                    </figcaption>
+                </figure>
+
+                <!-- Right product grid -->
+                <div class="grid">
+                    <!-- card 1 -->
+                    <article class="card">
+                        <span class="tag new">New</span>
+                        <img src="https://glowing-theme.myshopify.com/cdn/shop/files/product-01-1.jpg?v=1736500601"
+                            alt="Shield Conditioner">
+                        <div class="price">$27.00</div>
+                        <h4>Shield Conditioner</h4>
+                    </article>
+
+                    <!-- card 2 -->
+                    <article class="card">
+                        <img src="https://glowing-theme.myshopify.com/cdn/shop/files/product-12-4.jpg?v=1736500688"
+                            alt="Natural Coconut Cleansing Oil">
+                        <div class="price">$21.00</div>
+                        <h4>Natural Coconut Cleansing Oil</h4>
+
+                    </article>
+
+                    <!-- card 3 -->
+                    <article class="card">
+                        <span class="tag sale">Sale</span>
+                        <img src="https://glowing-theme.myshopify.com/cdn/shop/files/product-04-1.jpg?v=1736500674"
+                            alt="Shield Shampoo">
+                        <div class="price"><span class="old">$40.00</span> $39.00</div>
+                        <h4>Shield Shampoo</h4>
+
+                    </article>
+
+                    <!-- card 4 -->
+                    <article class="card">
+                        <img src="https://glowing-theme.myshopify.com/cdn/shop/files/product-06-2.jpg?v=1736500658"
+                            alt="Enriched Duo">
+                        <div class="price">$27.00</div>
+                        <h4>Enriched Duo</h4>
+
+                    </article>
+
+                    <!-- card 5 -->
+                    <article class="card">
+                        <span class="tag new">New</span>
+                        <img src="https://glowing-theme.myshopify.com/cdn/shop/files/product-03-1.jpg?v=1736500607"
+                            alt="Enriched Hand &amp; Body Wash">
+                        <div class="price">$23.00</div>
+                        <h4>Enriched Hand &amp; Body Wash</h4>
+
+                    </article>
+
+                    <!-- card 6 -->
+                    <article class="card">
+                        <span class="tag sale">Sale</span>
+                        <img src="https://glowing-theme.myshopify.com/cdn/shop/files/product-05-2.jpg?v=1736500614"
+                            alt="Enriched Hand Wash">
+                        <div class="price"><span class="old">$35.00</span> $25.00</div>
+                        <h4>Enriched Hand Wash</h4>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <section class="discover">
+            <div class="discover-wrapper">
+                <h2 class="discover__title">More to Discover</h2>
+                <p class="discover__sub">
+                    Our bundles were designed to conveniently package your tanning essentials while saving you money.
+                </p>
+
+                <div class="discover__grid">
+                    <!-- Left card -->
+                    <a href="#" class="discover__card">
+                        <div class="discover__media">
+                            <img src="https://glowing-theme.myshopify.com/cdn/shop/files/image-box-01.jpg?v=1736504121"
+                                alt="Summer Collection">
+                        </div>
+                        <div class="discover__meta">
+                            <h3 class="discover__heading">Summer Collection</h3>
+                            <span class="discover__link">Shop Now →</span>
+                        </div>
+                    </a>
+
+                    <!-- Right card -->
+                    <a href="#" class="discover__card">
+                        <div class="discover__media">
+                            <img src="https://glowing-theme.myshopify.com/cdn/shop/files/image-box-02.jpg?v=1736504122"
+                                alt="From Our Blog">
+                        </div>
+                        <div class="discover__meta">
+                            <h3 class="discover__heading">From Our Blog</h3>
+                            <span class="discover__link">Read More →</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <footer class="site-footer">
+            <div class="container">
+                <div class="footer-top row gy-4">
+                    <div class="col-12 col-md-6 col-lg-3">
+                        <h4 class="ft-title">Company</h4>
+                        <ul class="ft-list">
+                            <li>Find a location nearest you. <a href="#" class="ft-link"></a></li>
+                            <li><a href="tel:+391013525684593" class="ft-link">+391 (0135) 2568 4593</a></li>
+                            <li><a href="mailto:hello@domain.com" class="ft-link">hello@domain.com</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Useful Links -->
+                    <div class="col-6 col-lg-3">
+                        <h4 class="ft-title">Useful Links</h4>
+                        <ul class="ft-menu">
+                            <li><a href="#">New Products</a></li>
+                            <li><a href="#">Best Sellers</a></li>
+                            <li><a href="#">Bundle &amp; Save</a></li>
+                            <li><a href="#">Online Gift Card</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-6 col-lg-3">
+                        <h4 class="ft-title">Information</h4>
+                        <ul class="ft-menu">
+                            <li><a href="#">Start A Return</a></li>
+                            <li><a href="#">Contact Us</a></li>
+                            <li><a href="#">Shipping FAQ</a></li>
+                            <li><a href="#">Terms &amp; Conditions</a></li>
+                            <li><a href="#">Privacy Policy</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-12 col-lg-3">
+                        <h4 class="ft-title"> <span>Good emails.</span></h4>
+                        <p class="ft-note">Enter your email below to be the first to know about new collections and
+                            product launches.</p>
+                        <form class="ft-form" action="#" method="post">
+                            <input type="email" placeholder="Enter your email address" required>
+                            <button type="submit">Subscribe</button>
+                        </form>
+                    </div>
+                </div>
+
+                <div class="footer-bottom">
+                    <div class="container-inner">
+                        <!-- left -->
+                        <div class="ft-left">
+                            <p class="copy">© Glowing 2025 | Powered by Shopify</p>
+                            <div class="social">
+                                <a aria-label="Instagram" href="#"><i class="ri-instagram-line"></i></a>
+                                <a aria-label="TikTok" href="#"><i class="ri-tiktok-line"></i></a>
+                                <a aria-label="X" href="#"><i class="ri-twitter-x-line"></i></a>
+                                <a aria-label="Facebook" href="#"><i class="ri-facebook-circle-line"></i></a>
+                                <a aria-label="YouTube" href="#"><i class="ri-youtube-line"></i></a>
+                            </div>
+                        </div>
+
+                        <!-- center logo (image) -->
+                        <div class="ft-center">
+                            <img src="https://glowing-theme.myshopify.com/cdn/shop/files/logo-dark-lg.png?v=1736504155"
+                                alt="GLOWING">
+                        </div>
+
+                        <!-- right payments -->
+                        <div class="ft-right">
+                            <ul class="payments">
+                                <li><img src="https://i0.wp.com/www.nfcw.com/wp-content/uploads/2015/01/Visa_2015.jpg?resize=350,200&ssl=1"
+                                        alt="Visa"></li>
+                                <li><img src="data:image/jpeg;base64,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"
+                                        alt="Mastercard"></li>
+                                <li><img src="https://i0.wp.com/www.nfcw.com/wp-content/uploads/2015/01/Visa_2015.jpg?resize=350,200&ssl=1"
+                                        alt="American Express"></li>
+                                <li><img src="data:image/jpeg;base64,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"
+                                        alt="Mastercard"></li>
+                                <li><img src="https://i0.wp.com/www.nfcw.com/wp-content/uploads/2015/01/Visa_2015.jpg?resize=350,200&ssl=1"
+                                        alt="Discover"></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
